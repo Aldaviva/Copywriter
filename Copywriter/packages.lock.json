@@ -22,9 +22,9 @@
       },
       "Unfucked": {
         "type": "Direct",
-        "requested": "[0.0.1-beta.53, )",
-        "resolved": "0.0.1-beta.53",
-        "contentHash": "cn/CRmctaDM/gbQhynqxYF0NX0L7fV0dw5TvcqAGhjhB9hNAHw7joP1h/qV+hhl1b1TC0UkfS8JcaysQpBj+VA=="
+        "requested": "[0.0.1-beta.65, )",
+        "resolved": "0.0.1-beta.65",
+        "contentHash": "p5V6SuLfwlGZuq9ngtdxZjIwhNO04gjpS1sXKsdShH+Zu8MJ0UOLuuTT4pXbPc7Ro81Mwz2QGIjkHY7kRcM+pw=="
       }
     },
     "net10.0/win-x64": {}
